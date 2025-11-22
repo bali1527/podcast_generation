@@ -1,0 +1,5 @@
+elevenlabs==2.22.0
+pydub
+fitz
+python-dotenv
+google-generativeai
